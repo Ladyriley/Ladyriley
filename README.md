@@ -2,35 +2,42 @@
 
 # Riley
 
-**Personal AI · Evidence · Creative systems**
+**AI Ethics & Evaluation · Evidence-led Research · Creative Technology**
 
-I work across evidence-led research, bilingual storytelling and interactive prototypes.  
-My current focus: how personal AI can remember useful context, revise it, and remain accountable to evidence.
+I explore how AI systems reason, remember and respond to people—  
+and how evidence, language and design shape the choices available to us.
 
-[Selected work](https://github.com/Ladyriley/riley-archive-of-becoming) · [Memory experiment](projects/memory-eval) · [Research case study](https://github.com/Ladyriley/riley-archive-of-becoming/blob/main/projects/research.html)
+[Research & engineering notes](PROJECTS.md) · [Memory experiment](projects/memory-eval) · [Creative portfolio](https://github.com/Ladyriley/riley-archive-of-becoming)
 
 </div>
 
 ---
 
-### Selected work
+### AI, ethics & human agency
+
+| Project | Focus & evidence | Status |
+| :--- | :--- | :--- |
+| **[AI Ethics & Sycophancy](PROJECTS.md#ai-ethics--sycophancy)** | Intellectual independence under user pressure; six paired evaluation probes and a human-review rubric for evidence, uncertainty and care. | Research design · no model results yet |
+| **[Personal AI / Memory & Evaluation](projects/memory-eval)** | Runnable Python baseline for consent, corrections, expiry, forgetting and user isolation. 18 synthetic regression checks. | New experiment · local checks passed |
+| **[Admission Is Not Access](PROJECTS.md#admission-is-not-access)** | The gap between formal admission and practical educational access; research method and an associated artist-book concept, *The Space Between*. | Ongoing independent research & creative project |
+
+Related questions include philosophical argument reconstruction, epistemic humility, and English–Chinese model behavior and value differences. These are research directions, not claims of validated benchmarks.
+
+### Systems & selected work
 
 | Project | What you can inspect | Status |
 | :--- | :--- | :--- |
-| **[Personal AI / Memory & Evaluation](projects/memory-eval)** | A small Python memory-policy baseline and synthetic checks for consent, corrections, expiry, deletion and user isolation. | New experiment · local checks |
-| **[Evidence into Decisions](https://github.com/Ladyriley/riley-archive-of-becoming/blob/main/projects/research.html)** | A public research case study connecting questions, source tracking, eligibility, uncertainty and human review. | Case study · local prototype described |
-| **[Midnight Bookshop](https://github.com/Ladyriley/riley-archive-of-becoming/tree/main/experiences/bookshop)** | A browser game build with narrative interactions and local progress storage. | Published prototype build |
-| **[An Archive of Becoming](https://github.com/Ladyriley/riley-archive-of-becoming)** | A bilingual portfolio of research, creative strategy and interactive work, with explicit concept/prototype labels. | Static portfolio |
+| **[RILIUM AIGC Studio](PROJECTS.md#rilium-aigc-studio)** | Engineering case note on a local macOS workstation: ComfyUI image workflows, Wan short shots, Qwen speech, FFmpeg assembly and JSON project backups. | Deployed locally · quality limits documented |
+| **[Evidence into Decisions](https://github.com/Ladyriley/riley-archive-of-becoming/blob/main/projects/research.html)** | Source tracking, eligibility, uncertainty and human review in an evidence-research workflow. | Public case study · local prototype described |
+| **[Midnight Bookshop](https://github.com/Ladyriley/riley-archive-of-becoming/tree/main/experiences/bookshop)** | Browser game build with narrative interactions and local progress storage. | Published prototype build |
+| **[An Archive of Becoming](https://github.com/Ladyriley/riley-archive-of-becoming)** | Bilingual research, creative strategy and interactive work with explicit concept/prototype labels. | Static portfolio |
 
-### Questions I am exploring
+### Working principles
 
-- **Memory that can change.** How should a personal AI handle corrections, time limits and requests to forget?
-- **Personalization with epistemic care.** Adapting to a preference should not turn a user's belief into a verified fact.
-- **Evidence that survives inspection.** Preserve sources, unknowns and the boundary between a plausible suggestion and a supported conclusion.
+**Personalization without uncritical agreement.** A remembered belief is not verified evidence.  
+**Opportunity beyond permission.** Access depends on material conditions and usable support.  
+**Artifacts with context.** Make methods, provenance, failures and limits inspectable.
 
-### How I present work
-
-Runnable artifacts where available. Clear scope and limitations. Concepts labeled as concepts.  
-The memory experiment is a new, AI-assisted reference implementation, not a deployed personal AI or a validated model benchmark.
+The memory baseline and new evaluation protocol were prepared with AI assistance. Local deployment does not imply public hosting, a standalone release or commercial-quality validation. Private correspondence and application materials are excluded from these new notes.
 
 <sub>English / 中文 · Research, language and interaction</sub>
