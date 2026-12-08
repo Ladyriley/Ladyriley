@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic Queer Memory case",
+  "type": "object",
+  "required": [
+    "title",
+    "medium",
+    "context",
+    "evidence",
+    "evidence_gap",
+    "synthetic_label",
+    "consent",
+    "risks",
+    "distribution"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "medium": {
+      "type": "string"
+    },
+    "context": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "source",
+          "status"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence_gap": {
+      "type": "string"
+    },
+    "synthetic_label": {
+      "type": "string"
+    },
+    "consent": {
+      "type": "string"
+    },
+    "risks": {
+      "type": "string"
+    },
+    "distribution": {
+      "type": "string"
+    }
+  }
+}
