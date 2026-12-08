@@ -1,0 +1,17 @@
+{
+  "title": "虚构案例：未存档的相遇",
+  "medium": "文字叙事",
+  "context": "虚构地点、虚构人物；不指称真实年代事件。",
+  "evidence": [
+    {
+      "claim": "这是对档案缺口的概念示例，并非历史事件",
+      "source": "项目说明",
+      "status": "illustrative"
+    }
+  ],
+  "evidence_gap": "没有可供推断具体人物或事件的史料。",
+  "synthetic_label": "AI 辅助创作的虚构叙事；并非历史证词。",
+  "consent": "无真实人物素材；公开前仍需语境审阅。",
+  "risks": "读者可能误认其为口述史。",
+  "distribution": "在标题和每段摘录保留虚构与 AI 标记。"
+}
