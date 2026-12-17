@@ -1,37 +1,131 @@
 <div align="center">
 
-# Riley
+<img src="assets/profile-banner.svg" alt="Riley — independent creative technology" width="100%">
 
-**Personal AI · Evidence · Creative systems**
+**AI-assisted product experiments · Interactive design · Digital humanities · Research**
 
-I work across evidence-led research, bilingual storytelling and interactive prototypes.  
-My current focus: how personal AI can remember useful context, revise it, and remain accountable to evidence.
+I explore how technology can support creative work, learning, and careful reasoning — and turn those questions into inspectable prototypes.
 
-[Selected work](https://github.com/Ladyriley/riley-archive-of-becoming) · [Memory experiment](projects/memory-eval) · [Research case study](https://github.com/Ladyriley/riley-archive-of-becoming/blob/main/projects/research.html)
+[Explore my portfolio](https://ladyriley.github.io/riley-archive-of-becoming/) · [Technical builds](BUILDS.md) · [Research notes](PROJECTS.md)
 
 </div>
 
----
+## Selected projects
 
-### Selected work
+Start with the work you can try, run, or inspect.
 
-| Project | What you can inspect | Status |
-| :--- | :--- | :--- |
-| **[Personal AI / Memory & Evaluation](projects/memory-eval)** | A small Python memory-policy baseline and synthetic checks for consent, corrections, expiry, deletion and user isolation. | New experiment · local checks |
-| **[Evidence into Decisions](https://github.com/Ladyriley/riley-archive-of-becoming/blob/main/projects/research.html)** | A public research case study connecting questions, source tracking, eligibility, uncertainty and human review. | Case study · local prototype described |
-| **[Midnight Bookshop](https://ladyriley.github.io/riley-archive-of-becoming/experiences/bookshop/)** | A browser game build with narrative interactions and local progress storage. | Live browser prototype |
-| **[An Archive of Becoming](https://ladyriley.github.io/riley-archive-of-becoming/)** | A bilingual portfolio of research, creative strategy and interactive work, with explicit concept/prototype labels. | Static portfolio |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Questions I am exploring
+### [GRAMMATA — NÜSHU](https://github.com/Ladyriley/rilium-grammata-nushu)
 
-- **Memory that can change.** How should a personal AI handle corrections, time limits and requests to forget?
-- **Personalization with epistemic care.** Adapting to a preference should not turn a user's belief into a verified fact.
-- **Evidence that survives inspection.** Preserve sources, unknowns and the boundary between a plausible suggestion and a supported conclusion.
+**Digital humanities · Progressive web app**
 
-### How I present work
+An interactive introduction to Nüshu (女书), with a card-based course selector, character recognition, five short chapters and a free-writing canvas. Progress stays in the current browser.
 
-Runnable artifacts where available. Clear scope and limitations. Concepts labeled as concepts.  
-The memory experiment is a new, AI-assisted reference implementation, not a deployed personal AI or a validated model benchmark.
+[Try the web app](https://ladyriley.github.io/rilium-grammata-nushu/) · [Engineering notes](https://github.com/Ladyriley/rilium-grammata-nushu/blob/main/docs/engineering-baseline.md)
 
-<sub>English / 中文 · Research, language and interaction</sub>
+<sub>Early PWA · HTML, JavaScript, local fonts, service worker</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [RILIUM Cast](https://github.com/Ladyriley/rilium-cast)
+
+**Creative AI workflow · Local application**
+
+A script-to-casting workspace for fictional characters: structured dossiers, script evidence, continuity comparisons, shot prompts and a printable Casting Book.
+
+[Run locally](https://github.com/Ladyriley/rilium-cast#立即运行--quick-start) · [Example output](https://github.com/Ladyriley/rilium-cast/tree/main/demo) · [Tests](https://github.com/Ladyriley/rilium-cast/tree/main/tests)
+
+<sub>v0.1.1 · Python standard library · No API key required</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [Personal AI — Memory & Evaluation](projects/memory-eval)
+
+**AI product research · Python experiment**
+
+A small memory-policy reference implementation exploring consent, correction, expiry, deletion, attribution and user isolation using synthetic cases.
+
+[Run the evaluator](projects/memory-eval#run) · [Policy design](projects/memory-eval#policy-choices)
+
+<sub>Experimental baseline · Not a deployed AI or model benchmark</sub>
+
+</td>
+<td valign="top">
+
+### [Midnight Bookshop](https://github.com/Ladyriley/riley-archive-of-becoming/tree/main/experiences/bookshop)
+
+**Interactive storytelling · Browser game**
+
+A narrative browser prototype with interactions and locally stored progress. The published repository contains built assets, rather than a complete development source tree.
+
+[Play the prototype](https://ladyriley.github.io/riley-archive-of-becoming/experiences/bookshop/) · [Case study](https://ladyriley.github.io/riley-archive-of-becoming/projects/bookstore.html)
+
+<sub>Published browser build · Interactive narrative</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [Book Visual Atlas](https://github.com/Ladyriley/book-visual-atlas)
+
+**Agent workflow · Visual learning**
+
+A source-grounded workflow for turning reading notes into argument maps, concept diagrams and study illustrations while keeping evidence separate from interpretation.
+
+[Read the skill](https://github.com/Ladyriley/book-visual-atlas/blob/main/SKILL.md) · [Usage](https://github.com/Ladyriley/book-visual-atlas)
+
+<sub>Agent Skill · Requires a compatible host and source material</sub>
+
+</td>
+<td valign="top">
+
+### [Tabletop Piano](https://github.com/Ladyriley/tabletop-piano)
+
+**Computer vision · Human-computer interaction**
+
+A camera-based Python gesture prototype that maps fingertip motion to synthesized notes. The physical tabletop-contact and projection hypotheses remain to be validated.
+
+[Source and limitations](https://github.com/Ladyriley/tabletop-piano) · [Mapping checks](https://github.com/Ladyriley/tabletop-piano/blob/main/CHECKS.json)
+
+<sub>Prototype · Python, MediaPipe, OpenCV</sub>
+
+</td>
+</tr>
+</table>
+
+## More to explore
+
+- **[Girls’ Night](https://github.com/Ladyriley/rilium-girls-night)** — a consent-first party planner and [interactive preview](https://ladyriley.github.io/rilium-girls-night/). Full commercial package is separate.
+- **[Evidence into Decisions](https://ladyriley.github.io/riley-archive-of-becoming/projects/research.html)** — an evidence-led research case study about tracking sources, unknowns and human review.
+- **[RILIUM AIGC Studio](PROJECTS.md#rilium-aigc-studio)** — engineering notes from a local AI-assisted media workstation; not a public cloud product.
+- **[Research & creative technology](PROJECTS.md)** — AI ethics, sycophancy and the relationship between formal admission and practical access.
+
+## Research questions
+
+- How should a personal AI handle corrections, expiration, and requests to forget?
+- How can personalization remain supportive without treating a user's belief as verified evidence?
+- How can creative and research systems preserve source attribution, uncertainty, and the limits of a claim?
+
+## What I'm learning and building
+
+| Focus | Evidence to inspect |
+|---|---|
+| Web development & interaction | HTML, CSS, JavaScript, PWA, local browser state |
+| Structured workflows & local tools | Python, JSON data, validation, export and reproducible checks |
+| Creative and human-centered technology | Script workflows, digital humanities, computer-vision experiments |
+| Responsible AI product research | Memory rules, evidence attribution, uncertainty and evaluation design |
+
+I use AI-assisted development to prototype and iterate. I define product questions, design requirements and creative direction, and am building the technical skills to explain, modify and test the resulting systems. I distinguish runnable code from concepts, documented checks from independently validated results, and prototypes from production products.
+
+**English / 中文** · I welcome constructive feedback, thoughtful product questions, and internship or collaborative project opportunities.
+
+[Portfolio](https://ladyriley.github.io/riley-archive-of-becoming/) · [All repositories](https://github.com/Ladyriley?tab=repositories)
 
