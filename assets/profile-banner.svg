@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Riley — independent creative technology and AI systems</title>
+<desc id="desc">A dark plum editorial-style banner with a large Riley wordmark and an abstract orbital line illustration.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171719"/><stop offset=".64" stop-color="#24232c"/><stop offset="1" stop-color="#293d3a"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7a6d4"/><stop offset="1" stop-color="#8cbbaa"/></linearGradient>
+  <clipPath id="clip"><rect width="1200" height="320" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<g opacity=".18" stroke="#d6bde4" stroke-width="1"><path d="M790 0V320M850 0V320M910 0V320M970 0V320M1030 0V320M1090 0V320M1150 0V320"/><path d="M790 40H1200M790 100H1200M790 160H1200M790 220H1200M790 280H1200"/></g>
+<g fill="none" stroke="url(#line)" stroke-width="1.7">
+<circle cx="992" cy="160" r="118" opacity=".54"/>
+<ellipse cx="992" cy="160" rx="152" ry="47" transform="rotate(-33 992 160)" opacity=".86"/>
+<ellipse cx="992" cy="160" rx="152" ry="47" transform="rotate(33 992 160)" opacity=".56"/>
+<ellipse cx="992" cy="160" rx="57" ry="142" transform="rotate(9 992 160)" opacity=".66"/>
+<path d="M992 42v236M874 160h236" opacity=".35"/>
+</g>
+<circle cx="992" cy="160" r="7" fill="#e8cf94"/>
+<circle cx="886" cy="222" r="4" fill="#a6c7b2"/><circle cx="1075" cy="67" r="4" fill="#e6d4a9"/>
+<path d="M50 44h58" stroke="#bfadd9" stroke-width="3"/>
+<text x="50" y="76" font-family="Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3" fill="#c9b8e0">INDEPENDENT CREATIVE TECHNOLOGY</text>
+<text x="43" y="179" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="400" fill="#f7f0df" letter-spacing="-4">Riley.</text>
+<text x="53" y="223" font-family="Arial, sans-serif" font-size="24" fill="#e6dfd4">Building at the intersection of AI, design, and the humanities.</text>
+<path d="M53 262H727" stroke="#a9a2b1" stroke-opacity=".32"/>
+<text x="53" y="289" font-family="Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#b7cfbd">PRODUCT EXPERIMENTS  /  DIGITAL HUMANITIES  /  EVIDENCE-LED RESEARCH</text>
+</g></svg>
