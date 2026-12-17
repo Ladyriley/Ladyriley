@@ -6,6 +6,8 @@ A deliberately small reference implementation for a product question: **what sho
 
 This is a newly created, AI-assisted portfolio experiment. It does not call a model, extract memories from conversations, implement semantic retrieval or demonstrate production readiness.
 
+**Verified 2026-12-18:** 18/18 synthetic regression checks passed. [Run record with source hashes](verification-2026-12-18.md). This is a policy implementation check, not a model benchmark.
+
 ## Run
 
 From the repository root:
