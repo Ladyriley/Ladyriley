@@ -80,9 +80,9 @@ A narrative browser prototype with interactions and locally stored progress. The
 
 A source-grounded workflow for turning reading notes into argument maps, concept diagrams and study illustrations while keeping evidence separate from interpretation.
 
-[Read the skill](https://github.com/Ladyriley/book-visual-atlas/blob/main/SKILL.md) · [Usage](https://github.com/Ladyriley/book-visual-atlas)
+[Try the interactive preview](https://ladyriley.github.io/riley-archive-of-becoming/experiences/book-visual-atlas/) · [Read the skill](https://github.com/Ladyriley/book-visual-atlas/blob/main/SKILL.md)
 
-<sub>Agent Skill · Requires a compatible host and source material</sub>
+<sub>Manual browser preview · Full skill requires a compatible host</sub>
 
 </td>
 <td valign="top">
