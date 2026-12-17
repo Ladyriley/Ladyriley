@@ -37,7 +37,7 @@ An interactive introduction to Nüshu (女书), with a card-based course selecto
 
 A script-to-casting workspace for fictional characters: structured dossiers, script evidence, continuity comparisons, shot prompts and a printable Casting Book.
 
-[Run locally](https://github.com/Ladyriley/rilium-cast#立即运行--quick-start) · [Example output](https://github.com/Ladyriley/rilium-cast/tree/main/demo) · [Tests](https://github.com/Ladyriley/rilium-cast/tree/main/tests)
+[Run locally](https://github.com/Ladyriley/rilium-cast#立即运行--quick-start) · [Example output](https://github.com/Ladyriley/rilium-cast/tree/main/demo) · [Verification: 12 tests + UI](https://github.com/Ladyriley/rilium-cast/blob/main/docs/verification-2026-12-18.md)
 
 <sub>v0.1.1 · Python standard library · No API key required</sub>
 
@@ -52,9 +52,9 @@ A script-to-casting workspace for fictional characters: structured dossiers, scr
 
 A small memory-policy reference implementation exploring consent, correction, expiry, deletion, attribution and user isolation using synthetic cases.
 
-[Run the evaluator](projects/memory-eval#run) · [Policy design](projects/memory-eval#policy-choices)
+[Run the evaluator](projects/memory-eval#run) · [18-check run record](projects/memory-eval/verification-2026-12-18.md)
 
-<sub>Experimental baseline · Not a deployed AI or model benchmark</sub>
+<sub>18 synthetic checks passed · Not a deployed AI or model benchmark</sub>
 
 </td>
 <td valign="top">
