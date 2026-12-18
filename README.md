@@ -6,7 +6,7 @@
 
 I explore how technology can support creative work, learning, and careful reasoning — and turn those questions into inspectable prototypes.
 
-[Explore my portfolio](https://ladyriley.github.io/riley-archive-of-becoming/) · [Technical builds](BUILDS.md) · [Research notes](PROJECTS.md)
+[Explore my portfolio](https://ladyriley.github.io/riley-archive-of-becoming/) · [Try six technical projects](https://ladyriley.github.io/riley-archive-of-becoming/#builds) · [Technical builds](BUILDS.md) · [Research notes](PROJECTS.md)
 
 </div>
 
@@ -37,7 +37,7 @@ An interactive introduction to Nüshu (女书), with a card-based course selecto
 
 A script-to-casting workspace for fictional characters: structured dossiers, script evidence, continuity comparisons, shot prompts and a printable Casting Book.
 
-[Run locally](https://github.com/Ladyriley/rilium-cast#立即运行--quick-start) · [Example output](https://github.com/Ladyriley/rilium-cast/tree/main/demo) · [Verification: 12 tests + UI](https://github.com/Ladyriley/rilium-cast/blob/main/docs/verification-2026-12-18.md)
+[Run locally](https://github.com/Ladyriley/rilium-cast#立即运行--quick-start) · [Open generated Casting Book](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/casting-book.html) · [Verification: 12 tests + UI](https://github.com/Ladyriley/rilium-cast/blob/main/docs/verification-2026-12-18.md)
 
 <sub>v0.1.1 · Python standard library · No API key required</sub>
 
